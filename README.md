@@ -82,3 +82,4 @@ Le jeu complet n'est pas inclus : télécharger [CNRPark-Patches-150x150](http:/
 
 - [lbp-section1-descripteur](https://github.com/seydi-alioune-gueye/lbp-section1-descripteur)
 - [lbp-section3-metriques](https://github.com/seydi-alioune-gueye/lbp-section3-metriques)
+- [Section 4](https://github.com/seydi-alioune-gueye/lbp-section4-multiechelle)
